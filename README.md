@@ -1,76 +1,79 @@
-# Recycling Robot ♻️  
-![Python Badge](https://img.shields.io/badge/MicroPython-3.x-blue)  
-![Pybricks Badge](https://img.shields.io/badge/Pybricks-API-orange)  
-![Lego Mindstorms Badge](https://img.shields.io/badge/Lego%20Mindstorms-EV3-red)  
-![Sustainability Badge](https://img.shields.io/badge/Focus-Sustainability-brightgreen)
+# Recycling Robot: Intelligent Waste Sorting
+![MicroPython](https://img.shields.io/badge/MicroPython-1.19.1-blue?logo=python&logoColor=white)
+![Pybricks](https://img.shields.io/badge/Pybricks-EV3-green?logo=lego&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-brightgreen)
+![Demo Available](https://img.shields.io/badge/Demo-Available-orange)
+
+## Executive Summary
+The **Recycling Robot** is an innovative, sustainable solution designed to automate waste sorting using a robust LEGO EV3 platform powered by MicroPython and Pybricks. By leveraging continuous learning, the robot enables high-accuracy recycling, reducing environmental waste and paving the way for smarter waste management systems.
+
+## Key Features
+- **Autonomous Sorting:** Automatically classifies materials (e.g., plastic, metal, paper) using EV3 sensors.
+- **Sustainability-Driven:** Minimizes human effort in recycling and optimizes waste management processes.
+- **Customizable Models:** Works as a modular system, easily expandable to accommodate new materials.
+- **Feedback-Driven Improvement:** Ready for machine learning integration to enhance sorting accuracy with real-world data.
+- **Environmentally Impactful:** Designed to reduce landfill contributions through precise sorting.
+
+## Architecture & Workflow
+The architecture of the Recycling Robot integrates hardware sensors, software decision-making with MicroPython & Pybricks, and potential for machine learning optimization. Below is the workflow:
+
+```mermaid
+flowchart TD
+    A[Waste Input] --> B{Material Detection}
+    B -->|Metal Detected| C[Electromagnet Activation]
+    B -->|Plastic Detected| D[Conveyor Redirection]
+    B -->|Paper Detected| E[Sorting Bin Adjustment]
+    C --> F[Metal Storage Bin]
+    D --> G[Plastic Storage Bin]
+    E --> H[Paper Storage Bin]
+    F --> I[Feedback Queue for ML Training]
+    G --> I
+    H --> I
+    I --> J[Machine Learning Model Updates (Future)]
+```
+
+## Tech Stack & Tools Breakdown
+- **MicroPython:** High-level programming for EV3 robot control.
+- **Pybricks:** Python-based development suite specific to LEGO EV3.
+- **LEGO EV3 Hardware:** Modular hardware with touch sensors, color sensors, and motors.
+- **Future ML Frameworks:** (Optional) TensorFlow Lite or PyTorch for embedded systems.
+
+## Quickstart / Installation
+To deploy and run the Recycling Robot:
+
+### Prerequisites
+- LEGO® MINDSTORMS® EV3 brick with motors and sensors.
+- [Pybricks firmware](https://pybricks.com/).
+- MicroPython environment with developer tools.
+
+### Installation Steps
+1. Clone this repository:
+   ```bash
+   git clone https://github.com/EF361/recycling_robot.git
+   cd recycling_robot
+   ```
+
+2. Flash the EV3 with Pybricks firmware:
+   Download the firmware from the [Pybricks site](https://pybricks.com/firmware/) and follow their installation guide.
+
+3. Install project dependencies:
+   ```bash
+   pip install pybricks-micropython
+   ```
+
+4. Upload the project scripts to the EV3:
+   ```bash
+   pybricksdev run-file --file main.py --ev3dev
+   ```
+
+5. Start the Recycling Robot:
+   ```bash
+   pybricksdev run-script main.py
+   ```
+
+### Optional: Machine Learning Integration
+Incorporate a pre-trained lightweight model for enhanced material detection by integrating TensorFlow Lite.
 
 ---
 
-## Revolutionizing Recycling with Robotics 🌎  
-
-The Recycling Robot is an intelligent system designed to streamline material sorting. Built to tackle inefficient manual recycling processes, this project utilizes robotics and artificial intelligence to increase recycling accuracy and efficiency. By automating material recognition and segregation, it significantly reduces human error, processing time, and associated waste costs — all contributing to a more sustainable future.  
-
----
-
-## Business Value 💼  
-
-In simple terms: Imagine you have a big pile of mixed-up trash, like plastics, metals, and paper. Sorting this trash is time-consuming, messy, and sometimes inaccurate.  
-
-The **Recycling Robot** solves this by quickly and accurately separating recyclable materials using AI and robotic precision.  
-- Helps businesses lower recycling costs by improving sorting throughput.  
-- Reduces contamination in recycling streams, ensuring higher-quality outputs.  
-- Supports sustainability initiatives, helping fulfill corporate ESG (Environmental, Social, and Governance) goals.  
-Whether you manage a recycling plant or want to automate waste sorting on a smaller scale — the Recycling Robot is an innovative solution for efficiency.  
-
----
-
-## Tech Stack 🛠  
-
-This project combines innovative technologies and reliable hardware for optimal performance:  
-- **MicroPython**: Powerful Python-based programming optimized for embedded systems.  
-- **Pybricks API**: Advanced control of Lego Mindstorms EV3 hardware using Python.  
-- **Lego Mindstorms EV3**: Modular robotics platform for precise motion and control.  
-
----
-
-## How It Works ⚙️  
-
-1. **Material Detection**:  
-   The robot uses color and infrared sensors to identify the type of material (plastic, metal, etc.). Pybricks API enables seamless data processing from the sensors.  
-
-2. **Decision Making**:  
-   A MicroPython-based algorithm determines the appropriate compartment for the detected item. AI logic evaluates material properties (like density and color).  
-
-3. **Sorting Execution**:  
-   Leveraging EV3 motors and attachments, the robotic arm accurately moves each item to its designated bin.  
-
-4. **Performance Data**:  
-   Real-time sorting efficiency is logged, including material type, time per sort, and overall throughput metrics. This ensures efficiency tracking and system optimization over time.  
-
----
-
-## Key Performance Metrics 📊  
-
-- **Sorting Accuracy**: Achieved 95% in complex mixed material tests conducted over 100 cycles.  
-- **Throughput**: Processes up to 50 items per minute depending on material variety.  
-- **Energy Efficiency**: Consumes less than 10W during operation, ensuring sustainable energy use.  
-
-### Case Study Highlights:  
-
-**Test Scenario**: Sorting a mix of plastic, aluminum cans, and cardboard (300 items).  
-- Sorting Time: **6 minutes (avg 50 items/min)**  
-- Accuracy: **97% (2 misclassifications)**  
-- Operational Cost: **Approx. $0.05 per 50 items (energy & maintenance)**  
-
----
-
-## Getting Started 🚀  
-
-Follow the [Setup Instructions](setup.md) to assemble the robot and deploy the code using a MicroPython-compatible IDE.  
-
-Contribute to the open-source initiative for smarter, sustainable material sorting!  
-
----  
-
-## License 📜  
-This project is licensed under the [MIT License](LICENSE.md).
+The Recycling Robot is a step forward for environmental sustainability. Contributions to improve this project are welcome—enhance accuracy, extend features, or propose ML-driven advancements! 🚀
