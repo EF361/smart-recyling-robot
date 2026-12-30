@@ -141,6 +141,6 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 
 ## Author
 
-**Alicia Goh** (GitHub: EF361)  
+**Jiro** (GitHub: EF361)  
 A passionate AI and Software Engineer dedicated to advancing responsible robotics for a sustainable future.  
 Connect on [LinkedIn](https://www.linkedin.com/in/EF361).
